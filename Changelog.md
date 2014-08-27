@@ -1,4 +1,12 @@
 # Changelog
+## v1.0.2
+* Added knob-send.
+* Created "multiple pins" feature in some objects.
+* Redesigned "bar" to automatically scale element to CSS width.
+* Recreated loader and fixed error messages on port connecting.
+* Small changes in UI.
+
+
 ## v1.0.1
 * Changed data read functions. (reduced CPU usage)
 * Fixed knob function
