@@ -29,9 +29,9 @@ The project backlog is in the issues section.
 * No additional libraries by default.
 
 ## UI and CSS
+* The visual quality is one of main features of Involt.
 * UI should be consistent and should contain only classes referred to Involt. Maybe Involt should have extended version of UI kit or elements for wireframeing.
 * The UI files of loader and framework should be separated.
 * Each element should be proportional to each other.
 * The basic font is Source Sans Pro, it's suitable for user interfaces and it's free. Other possible fonts for future: Lato, Open Sans, Roboto etc.
 * Chrome Apps blocks less.js in default.
-
