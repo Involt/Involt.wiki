@@ -1,6 +1,8 @@
 ## Introduction
 The key to Involt is to "make it simple" to develop on every step of design process. It should be consistent in visual and coding. Syntax of each element should be similar to each other. To make a simple prototype Involt require from users only basic knowledge about HTML, CSS, Arduino and for more complex projects JQuery and eventually Chrome API.
 
+The project backlog is in the issues section.
+
 ## Project files
 * Involt is Chrome packaged app, it contains basic structure of manifest.json, index.html and background.js.
 * involt.js is the main file of framework. Inside this file there are connection, send and receive functions and framework elements.
