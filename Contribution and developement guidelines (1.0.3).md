@@ -19,7 +19,7 @@ The project backlog is in the issues section.
 * New send element should be added after the other elements at the end of script. For sending the data use the `arduinoSend(pin, digitalPins[pinIndex]);` function.
 * When the new element requires adding a html element to work you should include this in _HTML GENERATED ELEMENTS OF FRAMEWORK_ section.
 * Everything related to connection should be added at the beginning of script.
-* The Chrome API shouldn't be required for user to make Involt work.
+* The knowledge about Chrome API shouldn't be required for user to make Involt work.
 
 ## background.js
 * At this moment this file contains only information about window dimensions.
@@ -35,3 +35,7 @@ The project backlog is in the issues section.
 * Each element should be proportional to each other.
 * The basic font is Source Sans Pro, it's suitable for user interfaces and it's free. Other possible fonts for future: Lato, Open Sans, Roboto etc.
 * Chrome Apps blocks less.js in default.
+
+## Plugins
+* Actually Involt require plugins for knob and rangeslider element. In earlier versions there was an attempt to include JQuery UI, but this was not worth including only for rangeslider. Maybe in future Involt should be independent.
+* It's OK to add support for additional SDK or API but don't make Involt dependent on that.
