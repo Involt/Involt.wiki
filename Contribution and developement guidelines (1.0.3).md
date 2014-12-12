@@ -12,7 +12,7 @@ The project backlog is in the issues section.
 * Arduino sketch is included.
 
 ## involt.js
-* Keep in mind that not every possible UI element should be included in framework. Involt is based on basic elements only to improve user experience. For more specified UI elements user should use JQuery.
+* Keep in mind that not every possible UI element should be included in framework. Involt is based only on basic elements to improve user experience. For more specified UI elements user should use JQuery.
 * The data about pin values must be stored in `digitalPins[]` and `analogPins[]` array. The index should be only the number without prefix (For example: pin A0 value is stored in `analogPins[0]`). These arrays are global to make it simple for user to add custom script linked after the involt.js in index.html.
 * Only framework element should use `.ard` class. The parameters (based on syntax) of each element with this class is defined on app launch (check _IDENTIFY INVOLT OBJECTS AND DEFINE THEIR PARAMETERS_). The classes are converted to object data and can be accessed for example as JQuery `.data()` where object is number of class index in order (.ard is `.data("0")`). For example you can access pin of each element with `.data("2")` or `$(this).data("2");`. The pin number used for index in arrays can be accessed with `.data("pinNumber")`.
 * The `onReceive` function is used by Chrome API to read data from serial port. Involt automatically read and update the analog values from Arduino. Before 1.0.3 this function was also used to update the displayed value of each element. It was removed due to high CPU usage. Now UI is updated in 50ms interval inside `analogUpdate` function. 
