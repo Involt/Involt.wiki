@@ -39,3 +39,5 @@ The project backlog is in the issues section.
 ## Plugins
 * Actually Involt require plugins for knob and rangeslider element. In earlier versions there was an attempt to include JQuery UI, but this was not worth including only for rangeslider. Maybe in future Involt should be independent.
 * It's OK to add support for additional SDK or API but don't make Involt dependent on that.
+
+### Remember to test with Arduino everything you want to contribute.
