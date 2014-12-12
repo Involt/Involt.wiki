@@ -1,4 +1,3 @@
-# Changelog
 ## v1.0.2
 * Added knob-send.
 * Created "multiple pins" feature in some objects.
