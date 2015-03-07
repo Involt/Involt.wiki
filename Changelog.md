@@ -1,16 +1,18 @@
 ## v1.0.3
-* Major changes in involt.js
+Major changes in involt.js
 * Reduced CPU usage especially when receiving data from Arduino.
 * Fixed problems when connecting to device, fixed problems with connection ID.
 * JQuery objects rather than static variables (improved JS/JQuery support and performance in some objects, now it's easier to use involt with your custom script).
 * Removed JQuery UI as required plugin.
-* Send/receive additional pins is now easier. There is a new tutorial which describe how to do this.
+* Send/receive additional pins is now easier. There is a new tutorial which describes how to do this.
 * Changes in syntax, removed CSS multi-pins support (It's possible not by using CSS but by custom JQuery or using non-direct mode in arduino sketch).
 * Improved Arduino sketch (chromeSend function is now more flexible).
 * Added radio and checkbox
 * Divided CSS of loader and UI kit
 * New website and documentation.
 * Changes in tutorials.
+* New pages on Involt wiki.
+* Backlog on issues page.
 
 ## v1.0.2
 * Added knob-send.
