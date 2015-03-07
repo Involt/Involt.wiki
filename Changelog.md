@@ -1,5 +1,5 @@
 ## v1.0.3
-Major changes in involt.js
+* Major changes in involt.js
 * Reduced CPU usage especially when receiving data from Arduino.
 * Fixed problems when connecting to device, fixed problems with connection ID.
 * JQuery objects rather than static variables (improved JS/JQuery support and performance in some objects, now it's easier to use involt with your custom script).
