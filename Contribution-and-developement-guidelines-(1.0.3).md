@@ -11,6 +11,8 @@ The project backlog is in the issues section.
 * The fonts and JQuery with plugins are included to use the app in offline mode.
 * Arduino sketch is included.
 
+You should check the dev branch when you want to work on this project.
+
 ## involt.js
 * Keep in mind that not every possible UI element should be included in framework. Involt is based only on basic elements to improve user experience. For more specified UI elements user should use JQuery.
 * The data about pin values must be stored in `digitalPins[]` and `analogPins[]` array. The index should be only the number without prefix (For example: pin A0 value is stored in `analogPins[0]`). These arrays are global to make it simple for user to add custom script linked after the involt.js in index.html.
