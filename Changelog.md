@@ -1,7 +1,7 @@
 ## v1.0.4
 * Major changes in involt.js
 * Involt works like JQuery Plugin.
-* New JQuery methods that are Involt functions: pinDefine, sendValue, sendString pinSwap.
+* New JQuery methods that are Involt functions: pinDefine, sendValue, updateValue, sendString, pinSwap.
 * Defining Involt custom element is now more flexible with new methods and by way how it defines parameters.
 * Syntax is now more user friendly - now it's easier to work with many Involt elements. (Improved syntax readability)
 * Arduino sketch improvements. Now direct mode is not default and added autoPinMode to automatically define pinMode for upcoming pin data (It's default but it can be turned off when we are mixing digital inputs and outputs).
