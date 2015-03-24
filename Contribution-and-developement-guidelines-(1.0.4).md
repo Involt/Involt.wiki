@@ -23,6 +23,7 @@ You should check the dev branch when you want to work on this project.
 * When the new element requires adding a html element to work you should include this in _HTML GENERATED ELEMENTS OF FRAMEWORK_ section.
 * Everything related to connection should be added at the beginning of script.
 * The knowledge about Chrome API shouldn't be required for user to make Involt work.
+* You change debugMode to true to read the object data and what string is sent on each event.
 
 ## background.js
 * At this moment this file contains only information about window dimensions.
