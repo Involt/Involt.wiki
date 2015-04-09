@@ -1,3 +1,13 @@
+## v1.0.5
+* Now you can use the fn html attribute or .sendFn() method to send additional string which can be used to trigger functions in Arduino sketch. Tutorial is included.
+* Added string html attribute to define string with more than single word (it removes the css limitations).
+* Changed simple-slider to noUi slider plugin and fixed problem with defining beginning value of rangeslider.
+* Fixed knob-send problems with duplicated values sending.
+* Default values for dynamic elements: beginning value: 0, range: 0-255, step: 1.
+* Fixed problem with undefined array in Arduino sketch.
+* New examples on github.
+
+
 ## v1.0.4
 * Major changes in involt.js
 * Involt works like JQuery Plugin.
