@@ -4,7 +4,9 @@ Here you can find informations about upcoming releases, changelog and how to con
 
 [Involt changelog](https://github.com/Involt/Involt/wiki/Changelog)
 
-[Contribution and development guidelines](https://github.com/Involt/Involt/wiki/Contribution-and-development-guidelines-%281.0.4%29)
+[Contribution and development guidelines](https://github.com/Involt/Involt/wiki/Contribution-and-development-guidelines)
+
+
 
 [Development of the project](https://github.com/Involt/Involt/wiki/Development-of-the-project)
 
