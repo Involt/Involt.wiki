@@ -1,3 +1,18 @@
+## v1.0.6
+* Classic Bluetooth support, tested on hc-05 100% working
+* Fixed problems with blocked port on relaunching app.
+* Now it's possible to hold serial connection instead of reconnecting
+* JQuery .append() now works correctly with Involt elements
+* Major changes in involt.js
+* Improved debug notifications and error messages
+* Moved UI kit functions to framework.js
+* arduinoSend and sendFn now are involt object methods (involt.arduinoSend, involt.sendFn)
+* toggle-pwm changed to button-toggle
+* default values for knob and bar : range-0-1024
+* fixed bar scaling to range
+* changes in sketch function names (changed from chrome to involt ex. chromeSend = involtSend) and added to sketch involtSendString function (described in tutorials but not included in sketch).
+* involt website and documentation redesign
+
 ## v1.0.5
 * Now you can use the fn html attribute or .sendFn() method to send additional string which can be used to trigger functions in Arduino sketch. Tutorial is included.
 * Added string html attribute to define string with more than single word (it removes the css limitations).
