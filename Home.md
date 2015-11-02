@@ -9,5 +9,3 @@ Here you can find informations about upcoming releases, changelog and how to con
 
 
 [Development of the project](https://github.com/Involt/Involt/wiki/Development-of-the-project)
-
-[Syntax preview](https://github.com/Involt/Involt/wiki/Syntax)
