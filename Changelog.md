@@ -10,7 +10,7 @@
 * toggle-pwm changed to button-toggle
 * default values for knob and bar : range-0-1024
 * fixed bar scaling to range
-* changes in sketch function names (changed from chrome to involt ex. chromeSend = involtSend) and added to sketch involtSendString function (described in tutorials but not included in sketch).
+* changes in sketch function names (changed from chrome to involt ex. chromeSend = involtSend) and added to sketch involtSendString function (previously described in tutorials but not included in sketch).
 * involt website and documentation redesign
 
 ## v1.0.5
