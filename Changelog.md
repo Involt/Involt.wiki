@@ -14,7 +14,7 @@
 * New CSS layout.
 * Improved performance.
 * Changes in files structure (mobile related issues).
-* New documentation
+* New documentation and additional explanations based on user feedback.
 
 ## v1.0.6
 * Classic Bluetooth support, tested on hc-05 100% working
