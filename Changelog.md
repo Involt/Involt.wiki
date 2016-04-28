@@ -3,6 +3,7 @@
 * Pagination and layout (see [layout page](http://involt.github.io/getting-started/layout.html)).
 * Improved glitches reduction when receiving multiple string data (improvements still will be continued).
 * New arduino sketch that reduces the usage of string object (technically improves memory distribution and performance).
+* Direct mode is now depreciated.
 * Sending function from arduino to app with involtSendFunction (previously only from app to arduino, now bi-directional) (see [functions page](http://involt.github.io/getting-started/functions.html)).
 * Functions from app to arduino now are defined in css class instead of html attribute (add fn-functionName to css syntax)
 * value now must be added in css syntax with value- prefix. For example: ard button P3 value-255.
