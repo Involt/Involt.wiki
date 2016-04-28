@@ -1,3 +1,21 @@
+## v1.0.7 & v1.0.8
+* Mobile support with Classic Bluetooth and Android (Phonegap) (see [mobile page](http://involt.github.io/getting-started/mobile.html))
+* Pagination and layout (see [layout page](http://involt.github.io/getting-started/layout.html)).
+* Improved glitches reduction when receiving multiple string data (improvements still will be continued).
+* New arduino sketch that reduces the usage of string object (technically improves memory distribution and performance).
+* Sending function from arduino to app with involtSendFunction (previously only from app to arduino, now bi-directional) (see [layout page](http://involt.github.io/getting-started/funtions.html)).
+* Functions from app to arduino now are defined in css class instead of html attribute (add fn-functionName to css syntax)
+* value now must be added in css syntax with value- prefix. For example: ard button P3 value-255.
+* Separated arrays involtPin and involtString in both app and arduino sketch.
+* analogPins is now involtReceivedPin
+* New elements in reference: switch, involt-cta, involt-input, submit-button and html forms.
+* changes in bar and rangeslider behaviour (new classes: label-constant for constant label and for rangeslider fluid - to send values on real time, now by default rangeslider sends value on release to prevent buffer overload).
+* new .sendAndUpdate JQuery method
+* New CSS layout.
+* Improved performance.
+* Changes in files structure (mobile related issues).
+* New documentation
+
 ## v1.0.6
 * Classic Bluetooth support, tested on hc-05 100% working
 * Fixed problems with blocked port on relaunching app.
