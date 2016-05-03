@@ -1,3 +1,4 @@
+## Text for previous version... this page requires update
 ## Introduction
 The key to Involt is to "make it simple" to prototype on every step of design process. It should be consistent in visual and coding. Syntax of each element should be similar to each other. To make a simple prototype Involt require from users only basic knowledge about HTML, CSS, Arduino and for more complex projects Javascript/JQuery and eventually Chrome API. The framework works like bridge between software and hardware.
 
