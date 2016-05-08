@@ -1,3 +1,9 @@
+## v1.0.9
+* Low Energy support for Mobile tested with Adafruit Bluefruit
+* added gitignore file
+* Fixed CSS of loader
+* Fixed density scaling for mobile
+
 ## v1.0.7 & v1.0.8
 * Mobile support with Classic Bluetooth and Android (Phonegap) (see [mobile page](http://involt.github.io/getting-started/mobile.html))
 * Pagination and layout (see [layout page](http://involt.github.io/getting-started/layout.html)).
