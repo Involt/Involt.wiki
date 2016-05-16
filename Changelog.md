@@ -1,7 +1,7 @@
 ## v1.0.9
-* Low Energy support for Mobile tested with Adafruit Bluefruit
+* Low Energy support for Mobile tested with Adafruit Bluefruit(beta)
 * added gitignore file
-* Fixed CSS of loader
+* Fixed CSS of loader for mobile
 * Fixed density scaling for mobile
 
 ## v1.0.7 & v1.0.8
