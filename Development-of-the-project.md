@@ -11,7 +11,7 @@ There are a few things that requires different approach and direction to make In
 * If online version will be a success, there is possibility to make Involt extended version as SaaS and add hardware (online) interactions in existing layout (or build a new one) in browser (or standalone app). Now this is the only long term goal.
 * Again, some changes in CSS may occur - cordova doesn't handle shadows well and the UI kit must be simplified. Maybe some responsive styles are great idea.
 
-## Previous goals (1.0.9)
+## Previous goals (1.0.9, mostly done)
 * Involt should support Chrome **Bluetooth** API. DONE
 * Involt + Phonegap Build + Bluetooth LE = **easy mobile prototyping**. DONE WITH BT 2.0
 * One of the main feature of Involt is **fast prototyping**. Prepare Involt for prototyping and make it simpler with additional wireframing features. DONE
