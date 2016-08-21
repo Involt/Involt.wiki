@@ -21,4 +21,4 @@ _Personally making a UI for Involt is great case for my portfolio so the concept
 * Add support for more specified hardware like displays, shields etc. NOT NECESSARY/DONE
 * The **Chrome mobile apps (Cordova)** are still in development but there is a possibility to support bluetooth API. With Chrome mobile apps support it's possible to create mobile-ready framework without changing from Chrome to Cordova manually. TECHNICALLY DONE FOR PHONEGAP CHROME API PLUGINS
 * Make the project work **online** with Arduino YUN as Internet of Things solution. (or ESP8266)
-* Make the project outside of the Chrome Apps.
+* Make the project outside of the Chrome Apps. NODE-WEBKIT, DONE
