@@ -11,7 +11,10 @@ The project backlog is in the issues section.
 ## Project files
 * Project has moved from chrome packaged app to node webkit. It has the basic structure required for node webkit app. The mobile version is cordova/phonegap based. It's important that framework is "out of the box" solution, it's one of the main benefits from user site.
 * Metadata is in package.json and config.xml (for cordova).
+* Phonegap build is recommended way to handle the mobile setup.
 * Files structure must allow user to work both in NW and PG without changing files or moving them. (Only settings.js has to be changed).
+* Avoid NPM dependencies on desktop. Mobile still uses them for PG build.
+
 
 ## Communication
 * Pins in Involt automatically updates their states in software and hardware.
@@ -39,6 +42,7 @@ The project backlog is in the issues section.
 * These methods makes the pin states consistent.
 * Involt should support HTML inputs and forms in unnoticeable way.
 * The element parameters are defined by class or html attributes. Their consistency and semantics must be logical.
+* Avoid adding parameters that are related to only single element.
 * These parameters are stored in JQuery object data. (Attributes for inputs are also in html props).
 * The elements can manipulate the pin arrays but for updating their target value use JQuery .data(value, [value]).
 * String pins and value pins are separated so the arduino sketch can handle them. The receiving pin array contains both strings and values.
@@ -46,6 +50,7 @@ The project backlog is in the issues section.
 * Additional plugins are used but they may be removed in future.
 * The loader is not a part of framework script.
 * Some elements requires appending additional divs to make them work.
+* Don't add complex objects and interactions - if something is harder to handle from framework side there are JQuery methods (or at last pure javascript functions from involt object) to do them on their own.
 * It should be possible to edit the elements visually without touching the JS.
 * Read-only elements are interval-based, this may change in future. Currently there are no methods related to them.
 
