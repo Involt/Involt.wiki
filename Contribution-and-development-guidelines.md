@@ -8,6 +8,8 @@ The framework is focused on designers, students, makers and entry-level users. B
 
 The project backlog is in the issues section.
 
+_Because sometimes I'm working on some features outside of github you should contact me before adding features. Check the issues to see what is currently improved with next release._
+
 ## Project files
 * Project has moved from chrome packaged app to node webkit. It has the basic structure required for node webkit app. The mobile version is cordova/phonegap based. It's important that framework is "out of the box" solution, it's one of the main benefits from user site.
 * Metadata is in package.json and config.xml (for cordova).
@@ -68,5 +70,6 @@ The project backlog is in the issues section.
 ## Plugins
 * There are plugins to handle definition of object when appending new objects and knob/rangeslider.
 * New plugins should be avoided
+* No additional dependencies in communications
 
 ### Remember to test with Arduino everything you want to contribute.
