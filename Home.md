@@ -27,9 +27,3 @@ Development of the project has description of current milestones and future dire
 [Development of the project](https://github.com/Involt/Involt/wiki/Development-of-the-project)
 
 ***
-
-Since 1.1.0 the project is no longer used as chrome packaged app. Due to fact that google discontinues support for those apps the framework is now node-webkit based (it uses same API). This page is for someone who still want to check how to make the app backward compatible (or you can download previous releases).
-
-[From chrome apps to node-webkit](https://github.com/Involt/Involt/wiki/From-chrome-apps-to-node-webkit)
-
-***
