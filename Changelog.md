@@ -1,3 +1,27 @@
+## v1.1.0  (changes in this version are not backward compatibile)
+* Moved to node-webkit (due to google announcements about depreciating chrome apps).
+* Changes in syntax and UI elements to be focused on HTML inputs and their attributes (old syntax still works, some things are not backward compatibile, some UI elements are removed)
+* Changes in communication method (working more like global thread)
+* Normal pagination between pages possible (as html files).
+
+* Added possibility to listen for certain pin and trigger function when value is received
+* The involt core functions are independed from JQuery
+* Fixed the issue with not reconnecting serial port when loader is not launched
+* Refactored code and changes in some function names (and their locations)
+* Improved the behaviour of forms
+* Fixed problem with not displaying placeholders in inputs.
+* Changed the way how JQuery methods work (affects all UI elements)
+* All syntax parameters can be added by html attributes.
+* Reduced unnecessary ui elements ( toggle & button-toggle are merged, inputs are merged into involt-input, custom buttons are removed)
+* Improved usability and semantics of framework (pin arrays are merged into involt.pin array)
+* Changes in UI kit CSS (due to problems with phonegap and simplicity of editing it)
+* Involt "layout" is depreciated (it's not neccessary with normal pagination and reduces load times especially on mobile)
+* BT LE beta depreciated (for now)
+* Changes in manifest file (now package.json, window dimensions can be changed here)
+* Moved the config.xml due to changes in phonegap build
+* Changes in files structure and code
+* Updated, simplified documentation and wiki (based on my observations and feedback)
+
 ## v1.0.9
 * Low Energy support for Mobile tested with Adafruit Bluefruit(beta)
 * added gitignore file
