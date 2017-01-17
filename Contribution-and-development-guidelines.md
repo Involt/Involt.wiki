@@ -73,3 +73,15 @@ _Because sometimes I'm working on some features outside of github you should con
 * No additional dependencies in communications
 
 ### Remember to test with Arduino everything you want to contribute.
+
+## Checklist for tests
+
+Before I make automated tests in future (how to do this with hardware?), listed elements must work:
+
+* Loading Involt with Loader (serial and BT)
+* Loading Involt without Loader (serial and BT)
+* Check with Cordova (with and without loader)
+* Compare communication performance when changing communication methods (within sketch)
+* If changes in framework: test JQuery methods (all)
+* If changes in CSS: check on mobile.
+* Try to check with recent Node-webkit (and cordova?) version.
