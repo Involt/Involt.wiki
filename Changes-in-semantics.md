@@ -1,5 +1,3 @@
-Placeholder for changes in function and element names.
-
 # 1.1.0 (Moving from Chrome apps to NW)
 
 ## Syntax
