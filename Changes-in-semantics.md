@@ -4,7 +4,7 @@ Placeholder for changes in function and element names.
 
 ## Syntax
 * syntax can be added as html attributes like in html forms.
-* pin can be added as: pin after element name, as `pin-[pin]` class or `pin="[pin]"` attribute
+* pin can be added as: pin after element name ( `ard button P6`), as `pin-[pin]` class or `pin="[pin]"` attribute
 * string attribute is no longer supported, instead just simply use value attribute (not class for more than single word)
 
 ## Elements
