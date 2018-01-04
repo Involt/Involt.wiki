@@ -1,5 +1,10 @@
 ## Backlog
 The backlog is in the issues section of the project.
+## 2018
+* _After a long break in development I refreshed the documentation and upgraded to most recent Phonegap 7.0.1. (Waiting for final tests 04.01.2018 before publishing)_
+* _After 1.1.0 update most of bugs that caused Involt not to work correctly are fixed. Currently almost all of issues from users are about issues in their code not the Involt itself. Now I will focus on main features and enhancements._
+* _I will continue previous directions, without any pressure as project works fine and people use it._
+* _I will try Involt with my students during my physical computing courses (where I teach)._
 ## Directions of development (1.1.0)
 There are a few things that requires different approach and direction to make Involt exist and become more popular:
 * Google discontinues support for chrome packaged apps and **the framework is moved from chrome packaged apps to node-webkit.** It uses the same API so porting even before 1.1.0 was just copying and pasting the files into NW folder. With this milestone the communication is held in completly different way. Now the app is inside iframe where  UI is and main window contains the bridge between app and device. **Best benefit in this case is normal pagination system** which earlier was one of most annoying thing in framework. _I tried to work with window.postMessage but it doesn't work well with cordova and slows down the communication. Now it uses javascript scopes behaviour to manage the data._
