@@ -1,3 +1,11 @@
+## v1.1.0r2 (small refresh)
+* Updated to Phonegap 7.0.1
+* Fixed Icons detection for Phonegap. (Due to PG Build update?)
+* Fixed Loader scrolling bug
+* Major documentation update based on user feedback. New FAQ section.
+* Small fixes in Involt website code.
+
+
 ## v1.1.0  (changes in this version are not backward compatibile)
 * Moved to node-webkit (due to google announcements about depreciating chrome apps).
 * Changes in syntax and UI elements to be focused on HTML inputs and their attributes (old syntax still works, some things are not backward compatibile, some UI elements are removed)
