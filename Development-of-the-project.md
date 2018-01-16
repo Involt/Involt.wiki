@@ -1,5 +1,10 @@
 ## Backlog
 The backlog is in the issues section of the project.
+## Things that should be constantly considered in each next release
+* Improving overall performance of scripts and simplify the code.
+* Make easier JQuery methods and simplify the way how they behave?
+* Visual aspects of UI
+* Is there a way to improve communication? Especially reduction of glitches while receiving from device (BT).
 ## 2018
 * _After a long break in development I refreshed the documentation and upgraded to most recent Phonegap 7.0.1. (Waiting for final tests 04.01.2018 before publishing)_
 * _After 1.1.0 update most of bugs that caused Involt not to work correctly are fixed. Currently almost all of issues from users are about issues in their code not the Involt itself. Now I will focus on main features and enhancements._
@@ -18,7 +23,7 @@ There are a few things that requires different approach and direction to make In
 _Personally making a UI for Involt is great case for my portfolio so the concept might be designed earlier than development._
 * Again, some changes in CSS may occur - cordova doesn't handle shadows well and the UI kit must be simplified. Maybe some responsive styles are great idea.
 
-## Previous goals (1.0.9, mostly done)
+## Previous goals (<1.0.9, mostly done)
 * Involt should support Chrome **Bluetooth** API. DONE
 * Involt + Phonegap Build + Bluetooth LE = **easy mobile prototyping**. DONE WITH BT 2.0
 * One of the main feature of Involt is **fast prototyping**. Prepare Involt for prototyping and make it simpler with additional wireframing features. DONE
